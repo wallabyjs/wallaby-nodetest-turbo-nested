@@ -1,0 +1,20 @@
+{
+  "name": "@apps/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --import tsx/esm --test --experimental-test-module-mocks 'src/**/*.test.ts'",
+    "test:no-loader": "node --test --experimental-test-module-mocks 'src/**/*.test.ts'",
+    "test:ts-node": "node --loader ts-node/esm --test --experimental-test-module-mocks 'src/**/*.test.ts'"
+  },
+  "dependencies": {
+    "@packages/appw": "0.0.0",
+    "@packages/db": "0.0.0",
+    "@packages/spw": "0.0.0"
+  },
+  "devDependencies": {
+    "@packages/config-typescript": "0.0.0"
+  }
+}

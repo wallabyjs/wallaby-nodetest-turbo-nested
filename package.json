@@ -1,0 +1,23 @@
+{
+  "name": "wallaby-nodetest-email-issue-repro",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@11.12.1",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "turbo build",
+    "test:api": "npm --workspace @apps/api test",
+    "test:api:no-loader": "npm --workspace @apps/api run test:no-loader",
+    "test:api:ts-node": "npm --workspace @apps/api run test:ts-node"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "ts-node": "10.9.2",
+    "tsx": "4.21.0",
+    "turbo": "2.6.1",
+    "typescript": "5.9.2"
+  }
+}
